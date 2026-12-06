@@ -1,34 +1,27 @@
 # 🌌 PIXELVERSE
 
-### *Art Beyond Pixels.*
+<h3 align="center"><i>Art Beyond Pixels.\</i>\</h3>
 
-\<p align="center">   \<em>Where imagination transforms into ASCII art.\</em> \</p>
+<p align="center">   Where imagination transforms into ASCII art. </p>
 
-\<p align="center">   ✦ Explore · Create · Transform ✦ \</p>
+<p align="center">   ✦ Explore · Create · Transform ✦ </p>
 
 ---
 
-## ✧ Create Something Unique
+<h2 align="center">✧ Create Something Unique</h2>
 
-\<p align="center">
-&#x20; \<img src="assets/before-after.png" width="48%" alt="Image to ASCII"/>
-&#x20; \<img src="assets/iron-man.png" width="48%" alt="ASCII Art by Prompt"/>
-\</p>
+<table align="center">   <tr>     <td align="center">       <img src="assets/Before&After.png" width="100%" alt="Image to ASCII"/>       <b>Image to ASCII</b>     </td>     <td align="center">       <img src="assets/iron man.png" width="100%" alt="ASCII Art by Prompt"/>       <b>ASCII Art by Prompt\</b>     </td>   </tr> </table>
 
-\<p align="center">
-&#x20; \*\*Image to ASCII\*\* · \*\*ASCII Art by Prompt\*\*
-\</p>
+<h2 align="center">✦ Explore the Universe</h2>
 
-## ✦ Explore the Universe
+<p align="center">
+&#x20; <img src="assets/front.png" width="90%" alt="PIXELVERSE Sceneries"/>
+</p>
 
-\<p align="center">
-&#x20; \<img src="assets/front.png" width="90%" alt="PIXELVERSE Sceneries"/>
-\</p>
+---
 
-## ⚡ Built With
+<h3 align="center">⚡ Built With</h3>
 
-`HTML5` · `CSS3` · `JavaScript`
+<p align="center">HTML5 · CSS3 · JavaScript</p>
 
-\<p align="center">
-&#x20; \*\*Imagine. Create. Transform.\*\*
-\</p>
+<h3 align="center"><i>Imagine. Create. Transform.</i></h3>
