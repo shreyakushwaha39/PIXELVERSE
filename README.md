@@ -1,6 +1,6 @@
 # 🌌 PIXELVERSE
 
-<h3 align="center"><i>Art Beyond Pixels.\</i>\</h3>
+<h3 align="center"><i>Art Beyond Pixels.</i></h3>
 
 <p align="center">   Where imagination transforms into ASCII art. </p>
 
