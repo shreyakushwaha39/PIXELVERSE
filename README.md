@@ -10,7 +10,7 @@
 
 <h2 align="center">✧ Create Something Unique</h2>
 
-<table align="center">   <tr>     <td align="center">       <img src="assets/Before&After.png" width="100%" alt="Image to ASCII"/>       <b>Image to ASCII</b>     </td>     <td align="center">       <img src="assets/iron man.png" width="100%" alt="ASCII Art by Prompt"/>       <b>ASCII Art by Prompt\</b>     </td>   </tr> </table>
+<table align="center">   <tr>     <td align="center">       <img src="assets/Before&After.png" width="100%" alt="Image to ASCII"/>       <b>Image to ASCII</b>     </td>     <td align="center">       <img src="assets/iron man.png" width="100%" alt="ASCII Art by Prompt"/>       <b>ASCII Art by Prompt</b>     </td>   </tr> </table>
 
 <h2 align="center">✦ Explore the Universe</h2>
 
